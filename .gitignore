@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# IDE / OS
+.vs/
+*.suo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local generated dataset folders (built by prepare_train_test_directories.py)
+/dataset/
+/DAHitRa/data/
+log.txt
+
+# Secrets
+.env
